@@ -1,0 +1,84 @@
+body {
+    background-color: bisque;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.custom {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.subtion {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: azure;
+    border: 3px solid #FFF1D0;
+    border-radius: 20px;
+    padding: 10px 20px;
+    color: black;
+}
+
+#weight {
+    padding: 5px 10px;
+    border: 2px solid #FFF1D0;
+    border-radius: 20px;
+    margin: 5px;
+}
+
+#height {
+    padding: 5px 10px;
+    border: 2px solid #FFF1D0;
+    border-radius: 20px;
+    margin: 5px;
+}
+
+#age {
+    padding: 5px 10px;
+    border: 2px solid #FFF1D0;
+    border-radius: 20px;
+    margin: 5px;
+}
+
+
+#gender {
+    padding: 5px 10px;
+    border: 2px solid #FFF1D0;
+    border-radius: 20px;
+    margin: 5px;
+}
+
+#toto {
+    padding: 10px 20px;
+    border: 2px solid #FFF1D0;
+    border-radius: 20px;
+    margin: 5px;
+    transition: all 0.3s ease;
+}
+
+#toto:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px white;
+    cursor: pointer;
+}
+
+#tutu {
+    padding: 10px 35px;
+    border: 2px solid #FFF1D0;
+    border-radius: 20px;
+    margin: 5px;
+    transition: all 0.3s ease;
+}
+
+#tutu:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px #E7180B;
+    cursor: pointer;
+}
+
+#result {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 5px;
+}
